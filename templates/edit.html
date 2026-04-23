@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+
+<body>
+
+<h2>Edit Student</h2>
+
+<form action="/update" method="POST">
+    <input type="hidden" name="id" value="{{student[0]}}">
+
+    Name: <input type="text" name="name" value="{{student[1]}}"><br>
+    Age: <input type="number" name="age" value="{{student[2]}}"><br>
+    Dept: <input type="text" name="dept" value="{{student[3]}}"><br>
+    Marks: <input type="number" name="marks" value="{{student[4]}}"><br>
+
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
